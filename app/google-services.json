@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "247508190115",
+    "project_id": "matchquiz-988e7",
+    "storage_bucket": "matchquiz-988e7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247508190115:android:0d035e901508a1060ed016",
+        "android_client_info": {
+          "package_name": "com.dinq.matchquiz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "247508190115-0rtssm9kqv36esj4kej2ea8f7kc7pu8k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtRqsEUo1UcUeJ7E8z0CLwVeBYB8Glw6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "247508190115-0rtssm9kqv36esj4kej2ea8f7kc7pu8k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

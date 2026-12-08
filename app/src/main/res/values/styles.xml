@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme">
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+    </style>
+    <style name="AppTheme.AppBarOverlay">
+    </style>
+    <style name="FullScreenWindow">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AppTheme.NoActionBar" >
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AppTheme.PopupOverlay">
+    </style>
+    <style name="MyRadioButton">
+        <item name="colorControlActivated">@color/colorPrimary</item>
+        <item name="colorControlNormal">#bdbdbd</item>
+    </style>
+    <style name="radiobuttonStyle">
+        <item name="colorControlActivated">@color/yellow</item>
+        <item name="colorControlNormal">@color/white</item>
+    </style>
+    <style name="GreenTextInputLayout">
+        <item name="android:textColor">@color/colorPrimary</item>
+    </style>
+</resources>

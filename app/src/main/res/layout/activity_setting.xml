@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Setting_Activity">
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:background="@drawable/img_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.appbar.AppBarLayout
+            android:visibility="gone" android:theme="@style/AppTheme.AppBarOverlay" android:id="@+id/app_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="wrap_content" app:popupTheme="@style/AppTheme.PopupOverlay">
+                <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/white" android:layout_gravity="center" android:id="@+id/txt_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting"/>
+            </androidx.appcompat.widget.Toolbar>
+        </com.google.android.material.appbar.AppBarLayout>
+        <ScrollView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_above="@+id/adView" android:layout_below="@+id/app_bar">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <RelativeLayout android:id="@+id/img_rel" android:layout_width="wrap_content" android:layout_height="60dp">
+                        <TextView android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:textSize="22dp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/choose" android:layout_centerInParent="true"/>
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@+id/btn_rel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/img_rel">
+                        <LinearLayout android:gravity="top|center_vertical|center_horizontal|center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <LinearLayout android:gravity="top|center_vertical|center_horizontal|center" android:orientation="vertical" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <RadioGroup android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <RadioButton android:theme="@style/radiobuttonStyle" android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/white" android:gravity="center" android:id="@+id/radio_add" android:background="@drawable/img_menu" android:paddingRight="10dp" android:layout_width="300dp" android:layout_height="48dp" android:button="@null" android:text="@string/addition" android:drawableRight="@drawable/selector" />
+                                <RadioButton android:theme="@style/radiobuttonStyle" android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/white" android:gravity="center" android:id="@+id/radio_sub" android:background="@drawable/img_menu" android:paddingRight="10dp" android:layout_width="300dp" android:layout_height="48dp" android:layout_marginTop="5dp" android:button="@null" android:text="@string/subtraction" android:drawableRight="@drawable/selector" />
+                                <RadioButton android:theme="@style/radiobuttonStyle" android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/white" android:gravity="center" android:id="@+id/radio_multi" android:background="@drawable/img_menu" android:paddingRight="10dp" android:layout_width="300dp" android:layout_height="48dp" android:layout_marginTop="5dp" android:button="@null" android:text="@string/multiplication" android:drawableRight="@drawable/selector" />
+                                <RadioButton android:theme="@style/radiobuttonStyle" android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/white" android:gravity="center" android:id="@+id/radio_div" android:background="@drawable/img_menu" android:paddingRight="10dp" android:layout_width="300dp" android:layout_height="48dp" android:layout_marginTop="5dp" android:button="@null" android:text="@string/division" android:drawableRight="@drawable/selector"/>
+                                <RadioButton android:theme="@style/radiobuttonStyle" android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium" android:textColor="@color/white" android:gravity="center" android:id="@+id/radio_mixed" android:background="@drawable/img_menu" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="300dp" android:layout_height="48dp" android:layout_marginTop="5dp" android:button="@null" android:text="@string/mixed" android:drawableRight="@drawable/selector"/>
+                            </RadioGroup>
+                        </LinearLayout>
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="5dp" android:layout_below="@+id/btn_rel">
+                        <RelativeLayout android:id="@+id/rel_sound" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:gravity="center"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="5dp"
+                                    android:gravity="center"
+                                    android:text="@string/sound"
+                                    android:textAppearance="@style/Base.TextAppearance.AppCompat.Large"
+                                    android:textStyle="bold" />
+
+                                <ImageView
+                                    android:id="@+id/img_sound"
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:layout_marginLeft="6dp"
+                                    android:background="@drawable/img_menu"
+                                    android:padding="4dp"
+                                    android:src="@drawable/ic_sound_one" />
+                            </LinearLayout>
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@+id/rel_radio" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:layout_below="@+id/rel_sound">
+                            <RadioGroup android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <RadioButton android:theme="@style/MyRadioButton" android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:id="@+id/radio_easy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/easy"/>
+                                <RadioButton android:theme="@style/MyRadioButton" android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:id="@+id/radio_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:layout_marginRight="5dp" android:text="@string/medium"/>
+                                <RadioButton android:theme="@style/MyRadioButton" android:textAppearance="@style/Base.TextAppearance.AppCompat.Large" android:id="@+id/hard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5dp" android:text="@string/hard"/>
+                            </RadioGroup>
+                        </RelativeLayout>
+                        <RelativeLayout android:gravity="center" android:layout_width="165dp" android:layout_height="match_parent" android:layout_marginTop="10dp" android:layout_below="@+id/rel_radio" android:layout_centerInParent="true">
+
+                            <Button
+                                android:id="@+id/btn_dialog"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:background="@drawable/img_menu"
+                                android:paddingTop="7dp"
+                                android:text="@string/timeset"
+                                android:textAlignment="center"
+                                android:textAppearance="@style/Base.TextAppearance.AppCompat.Medium"
+                                android:textColor="@color/white" />
+                            <Spinner android:gravity="center" android:id="@+id/spinner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                        </RelativeLayout>
+                    </RelativeLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+        </ScrollView>
+
+        <com.google.android.gms.ads.AdView xmlns:ads="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/adView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            ads:adSize="BANNER"
+            ads:adUnitId="@string/AdmobBannerAdsID"></com.google.android.gms.ads.AdView>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

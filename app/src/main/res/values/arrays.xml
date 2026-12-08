@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="operation_array">
+        <item>@string/addition</item>
+        <item>@string/subtraction</item>
+        <item>@string/multiplication</item>
+        <item>@string/division</item>
+    </array>
+    <array name="time_array">
+        <item>20 Second</item>
+        <item>40 Second</item>
+        <item>60 Second</item>
+        <item>80 Second</item>
+    </array>
+</resources>
